@@ -1,0 +1,6 @@
+{
+    "dataworkspace.excludedProjects": [
+        "SQL/SQL.sqlproj",
+        "localhost/localhost.sqlproj"
+    ]
+}

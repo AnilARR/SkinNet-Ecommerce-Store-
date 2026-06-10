@@ -1,0 +1,37 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "sqlproj: Build SQL",
+			"type": "process",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"/Users/anilrathod/skinet/SQL/SQL.sqlproj"
+			],
+			"problemMatcher": "$sqlproj-problem-matcher",
+			"isBackground": true,
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "Builds the SQL SQL project"
+		},
+		{
+			"label": "sqlproj: Build localhost",
+			"type": "process",
+			"command": "dotnet",
+			"args": [
+				"build",
+				"/Users/anilrathod/skinet/localhost/localhost.sqlproj"
+			],
+			"problemMatcher": "$sqlproj-problem-matcher",
+			"isBackground": true,
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"detail": "Builds the localhost SQL project"
+		}
+	]
+}
